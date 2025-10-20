@@ -390,7 +390,7 @@ class Password(TextLine):
 
     def validate(self, value):
         try:
-            existing = bool(self.get(self.context))
+            pass
         except AttributeError:
             existing = False
         if value is self.UNCHANGED_PASSWORD and existing:
