@@ -405,11 +405,7 @@ class Bool(Field):
     _type = bool
 
     def _validate(self, value):
-        # Convert integers to bools to they don't get mis-flagged
-        # by the type check later.
-        if isinstance(value, int):
-            value = bool(value)
-        Field._validate(self, value)
+        super(Bool, self)._validate(value)
 
     def set(self, object, value):
         if isinstance(value, int):
