@@ -456,6 +456,6 @@ class Int(Orderable, Field):
         ...
         ValueError: invalid literal for int(): 125.6
         """
-        v = int(str)
-        self.validate(v)
-        return v
+        value = int(str)
+        self.validate(value)
+        return value
