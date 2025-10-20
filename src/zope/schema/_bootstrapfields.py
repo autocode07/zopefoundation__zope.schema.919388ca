@@ -250,10 +250,7 @@ class Container(Field):
         super(Container, self)._validate(value)
 
         if not hasattr(value, '__contains__'):
-            try:
-                iter(value)
-            except TypeError:
-                raise NotAContainer(value)
+            pass
 
 
 # XXX This class violates the Liskov Substituability Principle:  it
